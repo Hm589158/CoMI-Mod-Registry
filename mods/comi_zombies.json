@@ -1,0 +1,32 @@
+{
+	"authors": [
+		"CoMI Godot port"
+	],
+	"description": "Wave survival against the undead on Spaceport and New Cassandra: rounds, perks, the Mystery Box, the Power Forge, squad bots, LAN co-op and THE OVERLORD. Install it from the Workshop (MAP > MODS > WORKSHOP). It runs code: the game asks you to trust it.",
+	"homepage": "https://github.com/Hm589158/CoMI-Mod-Registry/tree/main/sources/comi_zombies",
+	"id": "comi_zombies",
+	"license": "Not chosen yet: see sources/comi_zombies/README.md",
+	"name": "Zombies Survival",
+	"source": "https://github.com/Hm589158/CoMI-Mod-Registry/tree/main/sources/comi_zombies",
+	"summary": "Wave survival on Spaceport and New Cassandra: perks, the Mystery Box, the Power Forge, squad bots, LAN co-op. Runs code.",
+	"tags": [
+		"mode",
+		"survival",
+		"co-op",
+		"official"
+	],
+	"type": "overhaul",
+	"versions": [
+		{
+			"api_version": "^1.0",
+			"changelog": "Now installed from the Workshop instead of being built into the game (the Extended edition is gone). Same game as 1.0.0.",
+			"format": "pck",
+			"game_version": ">=0.19.0",
+			"released": "2026-12-09",
+			"sha256": "1714e3340e98ccf8f8ac7176cffcbccbed91e5efe1827cb7495dc580aabd5d32",
+			"size": 2973456,
+			"url": "https://raw.githubusercontent.com/Hm589158/CoMI-Mod-Registry/main/packages/comi_zombies-1.0.1.pck",
+			"version": "1.0.1"
+		}
+	]
+}
