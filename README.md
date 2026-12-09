@@ -11,8 +11,8 @@ blocklist.json       versions the game refuses to install and switches off at st
 index.json           built from the three above by tools/registry.py (never edit it by hand)
 schema/              JSON Schemas of every file (the reference for the format)
 tools/registry.py    check, build, and package checks (CI and maintainers)
-packages/            packages hosted in this repository (the demo mods and the official ones; yours belong in your own releases)
-sources/<id>/        the source of the official mods (today: comi_zombies), with their tests and build script
+packages/            packages hosted in this repository (the official mods; yours belong in your own releases)
+sources/<id>/        the source of the official mods (comi_zombies, comi_max_all), with their tests
 ```
 
 ## Official mods
@@ -24,6 +24,13 @@ ships as one app, and Zombies is an ordinary Workshop mod: its source, tests, Bl
 (size and SHA-256 checked) and plays a Zombies match with it in the exported build, so a change here
 that breaks it shows up there. See [sources/comi_zombies/README.md](sources/comi_zombies/README.md)
 to work on it or release a new version.
+
+**Max Everything** (`comi_max_all`) is for players who want everything at once. The game's former
+developer mode is gone from its settings. The mod unlocks every weapon, armour, hero, skill and
+accessory and takes them to their max level. It also sets every talent and EVOLVE to max, opens every
+slot, gives the highest player level, and sets gold, crystals and obsidian to 999999. The balances are
+topped up after spending; a setting turns that off. It is opt-in, runs code (the game asks for trust),
+and what it gave stays if it is turned off. Source and test: [sources/comi_max_all](sources/comi_max_all).
 
 ## Publishing a mod
 

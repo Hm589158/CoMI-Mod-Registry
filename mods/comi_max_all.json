@@ -1,0 +1,31 @@
+{
+  "id": "comi_max_all",
+  "name": "Max Everything",
+  "summary": "Unlocks everything at max level and gives 999999 gold and crystals. Runs code.",
+  "authors": [
+    "CoMI Godot port"
+  ],
+  "type": "script",
+  "description": "Unlocks everything and takes it to the top: every weapon and armour bought at max level, every hero with his armour and weapon at max, every skill at max, every accessory, every talent and EVOLVE at max, all weapon, skill and hero slots open, the highest level, and 999999 gold, crystals and obsidian (kept topped up after you spend, unless you turn that off). Turning the mod off or removing it keeps everything it gave. Runs code: you must trust it.",
+  "license": "MIT",
+  "tags": [
+    "cheat",
+    "progression",
+    "official"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "game_version": ">=0.19",
+      "api_version": "^1",
+      "url": "https://raw.githubusercontent.com/Hm589158/CoMI-Mod-Registry/main/packages/comi_max_all-1.0.0.zip",
+      "sha256": "8976e038b0722ed8bd56c504481c301f691c508de3ada0c80c8aa78510405a44",
+      "size": 1924,
+      "format": "zip",
+      "changelog": "First release: everything unlocked and at its maximum, 999999 gold, crystals and obsidian."
+    }
+  ],
+  "homepage": "https://github.com/Hm589158/CoMI-Mod-Registry/tree/main/sources/comi_max_all",
+  "source": "https://github.com/Hm589158/CoMI-Mod-Registry/tree/main/sources/comi_max_all"
+}

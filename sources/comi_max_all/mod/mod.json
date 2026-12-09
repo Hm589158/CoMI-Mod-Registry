@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "id": "comi_max_all",
+  "name": "Max Everything",
+  "version": "1.0.0",
+  "type": "script",
+  "description": "Unlocks everything and takes it to the top: every weapon and armour bought at max level, every hero with his armour and weapon at max, every skill at max, every accessory, every talent and EVOLVE at max, all weapon, skill and hero slots open, the highest level, and 999999 gold, crystals and obsidian (kept topped up after you spend, unless you turn that off). Turning the mod off or removing it keeps everything it gave. Runs code: you must trust it.",
+  "authors": ["CoMI Godot port"],
+  "license": "MIT",
+  "game_version": ">=0.19",
+  "api_version": "^1",
+  "entry": "main.gd",
+  "network": "client",
+  "settings": [
+    {"key": "refill", "type": "bool", "default": true, "label": "Keep gold, crystals and obsidian at 999999"}
+  ],
+  "tags": ["cheat", "progression", "official"]
+}
