@@ -11,8 +11,19 @@ blocklist.json       versions the game refuses to install and switches off at st
 index.json           built from the three above by tools/registry.py (never edit it by hand)
 schema/              JSON Schemas of every file (the reference for the format)
 tools/registry.py    check, build, and package checks (CI and maintainers)
-packages/            packages hosted in this repository (the demo mods; yours belong in your own releases)
+packages/            packages hosted in this repository (the demo mods and the official ones; yours belong in your own releases)
+sources/<id>/        the source of the official mods (today: comi_zombies), with their tests and build script
 ```
+
+## Official mods
+
+**Zombies Survival** (`comi_zombies`) used to be built into the game's Extended edition. The game now
+ships as one app, and Zombies is an ordinary Workshop mod: its source, tests, Blender scripts and
+`build.sh` are in [sources/comi_zombies](sources/comi_zombies), and its package is
+`packages/comi_zombies-<version>.pck`. The game's CI downloads that package from `index.json`
+(size and SHA-256 checked) and plays a Zombies match with it in the exported build, so a change here
+that breaks it shows up there. See [sources/comi_zombies/README.md](sources/comi_zombies/README.md)
+to work on it or release a new version.
 
 ## Publishing a mod
 

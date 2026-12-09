@@ -1,0 +1,22 @@
+{
+	"id": "comi_zombies",
+	"name": "Zombies Survival",
+	"version": "1.0.1",
+	"type": "overhaul",
+	"description": "Wave survival against the undead on Spaceport and New Cassandra: rounds, perks, the Mystery Box, the Power Forge, squad bots, LAN co-op and THE OVERLORD. Install it from the Workshop (MAP > MODS > WORKSHOP). It runs code: the game asks you to trust it.",
+	"authors": [
+		"CoMI Godot port"
+	],
+	"license": "Not chosen yet: see sources/comi_zombies/README.md",
+	"game_version": ">=0.19.0",
+	"api_version": "^1.0",
+	"entry": "comi_zombies.gd",
+	"save_version": 1,
+	"network": "mode",
+	"tags": [
+		"mode",
+		"survival",
+		"co-op",
+		"official"
+	]
+}
