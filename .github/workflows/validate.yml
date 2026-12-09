@@ -16,7 +16,7 @@ permissions:
 
 env:
   GODOT_VERSION: "4.7.2"
-  GAME_REPO: "Hm589158/CoMi_Godot"
+  GAME_REPO: "Hm589158/CoMi"
 
 jobs:
   validate:

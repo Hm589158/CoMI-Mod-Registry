@@ -16,10 +16,10 @@ packages/            packages hosted in this repository (the demo mods; yours be
 
 ## Publishing a mod
 
-1. **Make and test the mod** with the CoMI Mod SDK (`sdk/` in the game's repository).
+1. **Make and test the mod** with the CoMI Mod SDK (`sdk/` in [the game's repository](https://github.com/Hm589158/CoMi)).
 2. **Export a package** and host it where it cannot change: a **GitHub release asset** of your own
    repository is the usual place (`https://github.com/<you>/<repo>/releases/download/v1.0.0/<id>-1.0.0.zip`).
-   The template repository in the game's `sdk/workshop_template/` does this for you on every tag.
+   The template repository in [the game's repository](https://github.com/Hm589158/CoMi/tree/main/sdk/workshop_template) (`sdk/workshop_template/`) does this for you on every tag.
 3. **Write the registry entry.** The SDK does it from the package (size, SHA-256, dependencies come
    from the file; nothing is typed by hand):
    ```
